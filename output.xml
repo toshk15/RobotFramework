@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.2 on linux)" generated="2025-09-05T16:58:13.367962" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Invalid Login" source="/home/fernando/Documents/RobotFramework/test_invalid_login.robot">
+<test id="s1-t1" name="Validate Unsuccesful Login" line="11">
+<kw name="Find Navigation Page">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-05T16:58:13.496892" level="INFO">Opening browser 'Chrome' to base url 'http://localhost:5173/'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-05T16:58:13.496676" elapsed="2.245195"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-05T16:58:15.742211" elapsed="0.035511"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-05T16:58:15.778570" level="INFO">Clicking element 'xpath=//*[@id="root"]/nav/div/a[1]'.</msg>
+<arg>xpath=//*[@id="root"]/nav/div/a[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-05T16:58:15.777993" elapsed="0.080114"/>
+</kw>
+<status status="PASS" start="2025-09-05T16:58:13.496091" elapsed="2.362142"/>
+</kw>
+<kw name="Fill the login Form">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-05T16:58:15.858898" level="INFO">Typing text 'invalid_user' into text field 'css=input[placeholder="Username"]'.</msg>
+<arg>css=input[placeholder="Username"]</arg>
+<arg>invalid_user</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-05T16:58:15.858728" elapsed="0.121542"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-05T16:58:15.980666" level="INFO">Typing text 'invalid_user' into text field 'css=input[placeholder="Set password"]'.</msg>
+<arg>css=input[placeholder="Set password"]</arg>
+<arg>invalid_user</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-05T16:58:15.980424" elapsed="0.089222"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-05T16:58:16.069975" level="INFO">Clicking button 'xpath=//*[@id="root"]/div/div/div/form/button'.</msg>
+<arg>xpath=//*[@id="root"]/div/div/div/form/button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-05T16:58:16.069792" elapsed="0.082590"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-05T16:58:17.152970" level="INFO">Slept 1 second.</msg>
+<arg>1S</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-05T16:58:16.152527" elapsed="1.000832"/>
+</kw>
+<status status="PASS" start="2025-09-05T16:58:15.858475" elapsed="1.295225"/>
+</kw>
+<kw name="Wait until invalid user">
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2025-09-05T16:58:17.224959" level="INFO">${result} = Invalid credentials</msg>
+<var>${result}</var>
+<arg>xpath=//*[@id="root"]/div/div/div/form/div[3]</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-05T16:58:17.155251" elapsed="0.069771"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${result}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-09-05T16:58:17.225209" elapsed="0.000186"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>Invalid credentials</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-09-05T16:58:17.225501" elapsed="0.000227"/>
+</kw>
+<status status="PASS" start="2025-09-05T16:58:17.154424" elapsed="0.071377"/>
+</kw>
+<status status="PASS" start="2025-09-05T16:58:13.495591" elapsed="3.730385"/>
+</test>
+<doc>No Login form</doc>
+<status status="PASS" start="2025-09-05T16:58:13.368754" elapsed="3.857634"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Test Invalid Login" id="s1" pass="1" fail="0" skip="0">Test Invalid Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
